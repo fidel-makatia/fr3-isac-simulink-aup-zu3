@@ -1,0 +1,16 @@
+{
+  "solver": "Ansys HFSS 2025 R2 (v252, Full-Wave 3D DrivenModal FEM)",
+  "center_freq_ghz": 7.5,
+  "substrate": "Rogers RO4350B (1.524 mm, er=3.66, tan_d=0.0037, 35 um copper)",
+  "tx_rx_pitch_mm": 26.0,
+  "s11_baseline_7p5ghz_db": -9.91,
+  "s21_baseline_7p5ghz_db": -24.22,
+  "s11_decoupled_7p5ghz_db": -9.73,
+  "s21_decoupled_7p5ghz_db": -33.55,
+  "self_interference_suppression_7p5ghz_db": 9.33,
+  "mean_100mhz_ofdm_si_suppression_db": 9.36,
+  "uav_rotor_peak_flash_rcs_dbsm": -16.0,
+  "uav_rotor_tip_null_rcs_dbsm": -20.1,
+  "uav_rotor_flash_modulation_depth_db": 4.1,
+  "elapsed_sec": 800.6
+}

@@ -1,0 +1,35 @@
+<scene version="2.1.0">
+    <bsdf type="itu-radio-material" id="mat_tower_glass">
+        <string name="type" value="glass"/>
+        <float name="thickness" value="0.016"/>
+        <float name="scattering_coefficient" value="0.03"/>
+        <rgb name="color" value="0.30, 0.43, 0.56"/>
+    </bsdf>
+    <bsdf type="itu-radio-material" id="mat_concrete">
+        <string name="type" value="concrete"/>
+        <float name="thickness" value="0.30"/>
+        <float name="scattering_coefficient" value="0.08"/>
+        <rgb name="color" value="0.75, 0.73, 0.69"/>
+    </bsdf>
+    <bsdf type="itu-radio-material" id="mat_ground">
+        <string name="type" value="medium_dry_ground"/>
+        <float name="thickness" value="1.0"/>
+        <float name="scattering_coefficient" value="0.10"/>
+        <rgb name="color" value="0.23, 0.25, 0.28"/>
+    </bsdf>
+    <shape type="ply" id="mesh-towers_glass">
+        <string name="filename" value="meshes/towers_glass.ply"/>
+        <boolean name="face_normals" value="true"/>
+        <ref id="mat_tower_glass" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="mesh-buildings_concrete">
+        <string name="filename" value="meshes/buildings_concrete.ply"/>
+        <boolean name="face_normals" value="true"/>
+        <ref id="mat_concrete" name="bsdf"/>
+    </shape>
+    <shape type="ply" id="mesh-ground">
+        <string name="filename" value="meshes/ground.ply"/>
+        <boolean name="face_normals" value="true"/>
+        <ref id="mat_ground" name="bsdf"/>
+    </shape>
+</scene>

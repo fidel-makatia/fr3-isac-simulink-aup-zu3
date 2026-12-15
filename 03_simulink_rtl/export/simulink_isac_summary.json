@@ -1,0 +1,14 @@
+{
+  "tool": "MATLAB R2025a + Simulink + Fixed-Point Designer + Simulink HDL Coder",
+  "simulink_model": "isac_6g_ofdm_radar.slx",
+  "hdl_dut": "ISAC_CFAR_Classifier_DUT.v",
+  "total_cells_verified": 131072,
+  "bit_mismatches_vs_golden": 0,
+  "bit_match_pct": 100,
+  "pipeline_latency_cycles": 10,
+  "cycles_per_64x64_cpi": 4106,
+  "dl_64qam_median_snr_db": 49.61,
+  "dl_64qam_evm_pct": 1.84,
+  "dl_64qam_ber": 0,
+  "sim_elapsed_sec": 12.02
+}

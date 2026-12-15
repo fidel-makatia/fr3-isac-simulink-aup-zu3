@@ -1,0 +1,40 @@
+
+====================================================================
+ AUP-ZU3 (XCZU3EG) LIVE 6G FR3 ISAC RADAR-COMMS SILICON CO-PROCESSOR
+ PL HW Signature = 0x6615AC03
+====================================================================
+[ZU3-ISAC] CPI #00 | clks=4108 | UAV(r=13,d=28,n=17) | VEH(r=51,d=39,n=9) | ERR=0/4096
+[ZU3-ISAC] CPI #01 | clks=4108 | UAV(r=14,d=28,n=23) | VEH(r=13,d=14,n=16) | ERR=0/4096
+[ZU3-ISAC] CPI #02 | clks=4108 | UAV(r=15,d=28,n=16) | VEH(r=17,d=27,n=13) | ERR=0/4096
+[ZU3-ISAC] CPI #03 | clks=4108 | UAV(r=16,d=28,n=12) | VEH(r=17,d=28,n=11) | ERR=0/4096
+[ZU3-ISAC] CPI #04 | clks=4108 | UAV(r=17,d=28,n=17) | VEH(r=45,d=39,n=14) | ERR=0/4096
+[ZU3-ISAC] CPI #05 | clks=4108 | UAV(r=18,d=27,n=13) | VEH(r=44,d=39,n=3) | ERR=0/4096
+[ZU3-ISAC] CPI #06 | clks=4108 | UAV(r=19,d=27,n=10) | VEH(r=42,d=39,n=11) | ERR=0/4096
+[ZU3-ISAC] CPI #07 | clks=4108 | UAV(r=20,d=27,n=9) | VEH(r=41,d=39,n=12) | ERR=0/4096
+[ZU3-ISAC] CPI #08 | clks=4108 | UAV(r=21,d=27,n=14) | VEH(r=40,d=39,n=12) | ERR=0/4096
+[ZU3-ISAC] CPI #09 | clks=4108 | UAV(r=22,d=27,n=17) | VEH(r=24,d=27,n=6) | ERR=0/4096
+[ZU3-ISAC] CPI #10 | clks=4108 | UAV(r=38,d=39,n=16) | VEH(r=24,d=27,n=21) | ERR=0/4096
+[ZU3-ISAC] CPI #11 | clks=4108 | UAV(r=25,d=27,n=11) | VEH(r=24,d=27,n=11) | ERR=0/4096
+[ZU3-ISAC] CPI #12 | clks=4108 | UAV(r=26,d=27,n=10) | VEH(r=34,d=39,n=8) | ERR=0/4096
+[ZU3-ISAC] CPI #13 | clks=4108 | UAV(r=27,d=27,n=22) | VEH(r=33,d=39,n=9) | ERR=0/4096
+[ZU3-ISAC] CPI #14 | clks=4108 | UAV(r=28,d=27,n=11) | VEH(r=31,d=39,n=11) | ERR=0/4096
+[ZU3-ISAC] CPI #15 | clks=4108 | UAV(r=29,d=27,n=16) | VEH(r=46,d=51,n=7) | ERR=0/4096
+[ZU3-ISAC] CPI #16 | clks=4108 | UAV(r=30,d=27,n=17) | VEH(r=29,d=39,n=12) | ERR=0/4096
+[ZU3-ISAC] CPI #17 | clks=4108 | UAV(r=31,d=27,n=13) | VEH(r=27,d=39,n=10) | ERR=0/4096
+[ZU3-ISAC] CPI #18 | clks=4108 | UAV(r=32,d=27,n=13) | VEH(r=26,d=38,n=16) | ERR=0/4096
+[ZU3-ISAC] CPI #19 | clks=4108 | UAV(r=33,d=27,n=15) | VEH(r=24,d=38,n=14) | ERR=0/4096
+[ZU3-ISAC] CPI #20 | clks=4108 | UAV(r=34,d=27,n=19) | VEH(r=23,d=38,n=15) | ERR=0/4096
+[ZU3-ISAC] CPI #21 | clks=4108 | UAV(r=35,d=27,n=11) | VEH(r=22,d=38,n=16) | ERR=0/4096
+[ZU3-ISAC] CPI #22 | clks=4108 | UAV(r=36,d=27,n=16) | VEH(r=20,d=38,n=13) | ERR=0/4096
+[ZU3-ISAC] CPI #23 | clks=4108 | UAV(r=37,d=27,n=15) | VEH(r=19,d=38,n=12) | ERR=0/4096
+[ZU3-ISAC] CPI #24 | clks=4108 | UAV(r=38,d=27,n=14) | VEH(r=18,d=38,n=9) | ERR=0/4096
+[ZU3-ISAC] CPI #25 | clks=4108 | UAV(r=39,d=27,n=16) | VEH(r=17,d=38,n=17) | ERR=0/4096
+[ZU3-ISAC] CPI #26 | clks=4108 | UAV(r=40,d=27,n=18) | VEH(r=16,d=38,n=13) | ERR=0/4096
+[ZU3-ISAC] CPI #27 | clks=4108 | UAV(r=42,d=27,n=16) | VEH(r=43,d=27,n=12) | ERR=0/4096
+[ZU3-ISAC] CPI #28 | clks=4108 | UAV(r=43,d=27,n=16) | VEH(r=13,d=37,n=9) | ERR=0/4096
+[ZU3-ISAC] CPI #29 | clks=4108 | UAV(r=44,d=27,n=13) | VEH(r=12,d=37,n=12) | ERR=0/4096
+[ZU3-ISAC] CPI #30 | clks=4108 | UAV(r=45,d=27,n=26) | VEH(r=11,d=37,n=5) | ERR=0/4096
+[ZU3-ISAC] CPI #31 | clks=4108 | UAV(r=11,d=36,n=30) | VEH(r=10,d=36,n=10) | ERR=0/4096
+--------------------------------------------------------------------
+ AUP_ZU3_ISAC_ALL_32_DONE | CELLS=131072 | TOTAL_ERR=0
+====================================================================

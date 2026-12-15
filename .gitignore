@@ -1,0 +1,36 @@
+# Heavy intermediates, simulation caches, and raw video/render directories
+__pycache__/
+*.pyc
+.venv/
+*.aedt
+*.aedt.lock
+*.aedtresults/
+*.autosave
+slprj/
+*.slxc
+*.asv
+*.mex*
+
+# Keep compact CSV/JSON/Touchstone/.slx/.v/figures/GIF, exclude heavy binary caches & local videos
+*.npz
+*.bin
+*.bit
+*.xsa
+*.dcp
+*.mp4
+*.elf
+06_video/renders/
+06_video/composited/
+06_video/rd_thumbs/
+06_video/*.png
+06_video/video_data.json
+04_fpga_hil/xsim.dir/
+04_fpga_hil/fw_build/
+04_fpga_hil/*.jou
+04_fpga_hil/*.log
+04_fpga_hil/*.pb
+04_fpga_hil/*.wdb
+03_simulink_rtl/hdlsrc/**/_*
+03_simulink_rtl/hdlsrc/**/html/
+03_simulink_rtl/hdlsrc/**/gm_*
+03_simulink_rtl/hdlsrc/**/*.mat

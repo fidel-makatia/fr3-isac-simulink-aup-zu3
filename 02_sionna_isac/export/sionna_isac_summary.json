@@ -1,0 +1,21 @@
+{
+  "ray_tracer": "NVIDIA Sionna RT 2.2.1 (Mitsuba 3 / Dr.Jit LLVM/CUDA, Downtown Austin 3D Twin)",
+  "carrier_ghz": 7.5,
+  "bandwidth_mhz": 100.0,
+  "cpi_count": 32,
+  "rd_grid": [
+    64,
+    64
+  ],
+  "range_res_m": 1.499,
+  "vel_res_mps": 2.498,
+  "uav_detection_rate_baseline_pct": 46.9,
+  "uav_detection_rate_hfss_decoupled_pct": 100.0,
+  "vehicle_detection_rate_hfss_decoupled_pct": 96.9,
+  "uav_micro_doppler_classification_acc_pct": 93.8,
+  "vehicle_rigid_classification_acc_pct": 90.3,
+  "mean_adc_si_floor_suppression_db": 31.47,
+  "median_64qam_dl_snr_db": 49.61,
+  "median_64qam_evm_pct": 1.83,
+  "elapsed_sec": 5.3
+}
