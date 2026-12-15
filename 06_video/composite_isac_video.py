@@ -59,7 +59,7 @@ def main() -> None:
     f_mono  = load_font(15, bold=True)
     f_small = load_font(14, bold=False)
 
-    n_frames = 240
+    n_frames = 576
     for f in range(1, n_frames + 1):
         src_png = RENDERS / f"frame_{f:04d}.png"
         if not src_png.exists():
@@ -73,14 +73,17 @@ def main() -> None:
         ov = Image.new("RGBA", base.size, (0, 0, 0, 0))
         drw = ImageDraw.Draw(ov)
 
-        # Top-Left Act Banner
-        drw.rounded_rectangle([28, 24, 1140, 108], radius=12, fill=(10, 18, 30, 205), outline=(45, 195, 220, 185), width=2)
-        if f <= 72:
+        # Top-Left 4-Act Banner (24.0 s @ 24 fps)
+        drw.rounded_rectangle([28, 24, 1155, 108], radius=12, fill=(10, 18, 30, 205), outline=(45, 195, 220, 185), width=2)
+        if f <= 132:
             t_txt = "6G FR3 (7.50 GHz) Dual-Aperture ISAC Transceiver in Downtown Austin"
             s_txt = f"Ansys HFSS Via-Wall/EBG Decoupler ({hfss['mean_100mhz_ofdm_si_suppression_db']:+.1f} dB SI Suppression) · 100 MHz 64-QAM OFDM"
-        elif f <= 168:
-            t_txt = "Simultaneous Quadcopter Micro-Doppler Sensing & 64-QAM Vehicle Comms"
-            s_txt = f"Simulink HDL Coder 17-Tap CA-CFAR + Rotor Sideband Classifier Running Live on AUP-ZU3 (COM7)"
+        elif f <= 264:
+            t_txt = "Simultaneous 100 MHz 64-QAM Connected Vehicle Comms & Rigid-Body Radar"
+            s_txt = f"Congress Avenue Northbound Vehicle · Median DL SNR {sr['comms_dl_snr_db']} dB ({sr['comms_64qam_evm_pct']}% EVM) · Rigid Class 1"
+        elif f <= 432:
+            t_txt = "Quadcopter UAV Micro-Doppler Rotor Sensing Along East 4th Street Canyon"
+            s_txt = f"Simulink HDL Coder 17-Tap CA-CFAR + 4-Rotor Sideband Classifier Running Live on AUP-ZU3 (COM7)"
         else:
             t_txt = "32-CPI Silicon-in-the-Loop Multi-Target Tracking Summary"
             s_txt = f"131,072 / 131,072 Cells Bit-Exact (0 Errors) · {hil['measured_cpi_compute_latency_us']:.2f} us/CPI ({hil['cpis_per_second_throughput']:,} CPIs/s)"
@@ -141,7 +144,7 @@ def main() -> None:
 
     gif_out = DOCS_DIR / "isac_aup_zu3_preview.gif"
     pal_png = COMP_DIR / "palette.png"
-    vf = "fps=8,scale=540:-1:flags=lanczos"
+    vf = "fps=6,scale=500:-1:flags=lanczos"
     subprocess.run([ff, "-y", "-framerate", "24", "-i", str(COMP_DIR / "comp_%04d.png"),
                     "-vf", f"{vf},palettegen=max_colors=88", str(pal_png)], check=True)
     subprocess.run([ff, "-y", "-framerate", "24", "-i", str(COMP_DIR / "comp_%04d.png"),

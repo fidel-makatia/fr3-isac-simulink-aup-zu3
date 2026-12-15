@@ -34,11 +34,11 @@ ARGS = sys.argv[sys.argv.index("--") + 1 :] if "--" in sys.argv else []
 STILL = int(ARGS[ARGS.index("--still") + 1]) if "--still" in ARGS else None
 SAMPLES = int(ARGS[ARGS.index("--samples") + 1]) if "--samples" in ARGS else 12
 FSTART = int(ARGS[ARGS.index("--fstart") + 1]) if "--fstart" in ARGS else 1
-FEND = int(ARGS[ARGS.index("--fend") + 1]) if "--fend" in ARGS else 240
+FEND = int(ARGS[ARGS.index("--fend") + 1]) if "--fend" in ARGS else 576
 
 RENDERS = HERE / "renders"
 RENDERS.mkdir(parents=True, exist_ok=True)
-FPS, N_FRAMES = 24, 240
+FPS, N_FRAMES = 24, 576  # Full 24.0-second unhurried 4-Act 1920x1080 @ 24 fps film!
 
 
 def set_interp(obj, mode: str = "BEZIER") -> None:
@@ -470,11 +470,11 @@ def build_trajectory_ribbons(sc, uav_pts: list[Vector], veh_pts: list[Vector]) -
         ob = bpy.data.objects.new(name, cu)
         ob.visible_shadow = False
         ob.data.materials.append(principled_mat(name + "Mat", col, rough=0.3, emit=4.0))
-        # Only display 3D trajectory ribbons during Act 3 bird's-eye overview (frames 169..240)
+        # Only display 3D trajectory ribbons during Act 4 bird's-eye overview (frames 433..576)
         ob.hide_render = True
         ob.keyframe_insert(data_path="hide_render", frame=1)
         ob.hide_render = False
-        ob.keyframe_insert(data_path="hide_render", frame=169)
+        ob.keyframe_insert(data_path="hide_render", frame=433)
         sc.collection.objects.link(ob)
         obs.append(ob)
     return obs
@@ -544,16 +544,20 @@ def main() -> None:
     trk.up_axis = "UP_Y"
 
     u_e4 = Vector((0.9546, -0.2980, 0.0)).normalized()
+    u_cg = Vector((0.2980,  0.9546, 0.0)).normalized()
     cam_keys = [
-        # Act 1 (1..72): Unobstructed intersection close-up of Dual-Aperture ISAC Base Station + EBG Decoupler + AUP-ZU3
-        (1,   Vector((-2.4, 72.2, 16.4)), bs_p + Vector((0.2, 0.0, -0.1))),
-        (56,  Vector((2.5,  74.5, 20.5)), Vector((-3.0, 74.0, 12.5))),
-        # Act 2 (73..168): Open East 4th St centerline chase camera behind 4-rotor Quadcopter UAV
-        (88,  uav_pts[9]  - u_e4 * 9.5 + Vector((-0.8, 2.2, 2.8)), uav_pts[10] + u_e4 * 4.0 - Vector((0, 0, 1.2))),
-        (164, uav_pts[21] - u_e4 * 10.5 + Vector((-1.0, 2.5, 3.2)), uav_pts[22] + u_e4 * 4.0 - Vector((0, 0, 1.5))),
-        # Act 3 (169..240): Unobstructed NW-intersection aerial overview of Congress Ave & East 4th St dual tracks
-        (194, Vector((-14.0, 106.0, 96.0)),  Vector((10.0, 56.0, 10.0))),
-        (240, Vector((-8.0,  114.0, 112.0)), Vector((14.0, 54.0, 10.0))),
+        # Act 1 (1..132, 5.5 s): Unhurried macro orbit of Dual-Aperture ISAC Base Station + EBG Decoupler + AUP-ZU3
+        (1,   Vector((-2.4, 72.2, 16.2)), bs_p + Vector((0.2, 0.0, -0.1))),
+        (120, Vector((2.8,  75.0, 19.8)), bs_p + Vector((0.2, -1.5, -0.5))),
+        # Act 2 (133..264, 5.5 s): Congress Ave tracking dolly following Connected 64-QAM Vehicle driving North
+        (156, veh_pts[7]  + u_cg * 11.0 + Vector((4.5, 0.0, 4.8)), veh_pts[8]  + Vector((0.0, 0.0, 1.4))),
+        (254, veh_pts[14] + u_cg * 10.5 + Vector((4.2, 0.0, 5.2)), veh_pts[15] + Vector((0.0, 0.0, 1.4))),
+        # Act 3 (265..432, 7.0 s): Open East 4th St canyon aerial chase behind 4-rotor Quadcopter Delivery UAV
+        (292, uav_pts[15] - u_e4 * 9.5  + Vector((-0.8, 2.2, 2.8)), uav_pts[16] + u_e4 * 4.0 - Vector((0, 0, 1.2))),
+        (422, uav_pts[24] - u_e4 * 10.5 + Vector((-1.0, 2.5, 3.2)), uav_pts[25] + u_e4 * 4.0 - Vector((0, 0, 1.5))),
+        # Act 4 (433..576, 6.0 s): Unhurried NW-intersection aerial overview of Congress Ave & East 4th St silicon tracks
+        (468, Vector((-14.0, 106.0, 96.0)),  Vector((10.0, 56.0, 10.0))),
+        (576, Vector((-8.0,  115.0, 114.0)), Vector((14.0, 54.0, 10.0))),
     ]
     for fk, cp, tp in cam_keys:
         cam.location = cp
